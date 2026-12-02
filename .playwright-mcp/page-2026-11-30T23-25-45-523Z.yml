@@ -1,0 +1,31 @@
+- generic [active] [ref=f20e1]:
+  - generic [ref=f20e3]:
+    - complementary [ref=f20e4]:
+      - link "OpenDayCare Sala Soles" [ref=f20e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f20e10]:
+          - generic [ref=f20e11]: OpenDayCare
+          - generic [ref=f20e12]: Sala Soles
+      - generic [ref=f20e13]: Nueva publicación
+      - navigation [ref=f20e16]:
+        - link "Feed" [ref=f20e17] [cursor=pointer]:
+          - /url: /
+        - link "Niños" [ref=f20e20] [cursor=pointer]:
+          - /url: /kids
+        - link "Avisos" [ref=f20e25] [cursor=pointer]:
+          - /url: /avisos
+        - link "Mi cuenta" [ref=f20e28] [cursor=pointer]:
+          - /url: /mi-cuenta
+      - generic [ref=f20e33]:
+        - generic [ref=f20e34]: C
+        - generic [ref=f20e35]:
+          - generic [ref=f20e36]: Caro Giménez
+          - generic [ref=f20e37]: Maestra · Soles
+        - link "Cerrar sesión" [ref=f20e38] [cursor=pointer]:
+          - /url: /login
+    - main [ref=f20e41]:
+      - generic [ref=f20e43]:
+        - heading "Próximamente" [level=1] [ref=f20e44]
+        - paragraph [ref=f20e45]: Estamos trabajando en esta sección.
+  - button "Open Next.js Dev Tools" [ref=f20e51] [cursor=pointer]
+  - alert [ref=f20e55]

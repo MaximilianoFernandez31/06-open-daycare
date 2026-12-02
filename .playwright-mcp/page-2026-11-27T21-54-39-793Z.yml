@@ -1,0 +1,77 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "OpenDayCare Sala Soles" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]:
+          - generic [ref=e11]: OpenDayCare
+          - generic [ref=e12]: Sala Soles
+      - generic [ref=e13]: Nueva publicación
+      - navigation [ref=e16]:
+        - link "Feed" [active] [ref=e17] [cursor=pointer]:
+          - /url: /
+        - link "Niños" [ref=e20] [cursor=pointer]:
+          - /url: /ninos
+        - link "Avisos" [ref=e25] [cursor=pointer]:
+          - /url: /avisos
+        - link "Mi cuenta" [ref=e28] [cursor=pointer]:
+          - /url: /mi-cuenta
+      - generic [ref=e33]:
+        - generic [ref=e34]: C
+        - generic [ref=e35]:
+          - generic [ref=e36]: Caro Giménez
+          - generic [ref=e37]: Maestra · Soles
+        - link "Cerrar sesión" [ref=e38] [cursor=pointer]:
+          - /url: /login
+    - main [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e142]:
+          - paragraph [ref=e143]: GUARDERÍA · SALA SOLES
+          - heading "Buenas, Caro" [level=1] [ref=e144]
+          - paragraph [ref=e145]: 12 niños · viernes 27 nov
+        - generic [ref=e146]:
+          - generic [ref=e147]: C
+          - generic [ref=e148]: Compartí un momento…
+        - generic [ref=e153]: PUBLICADO HOY
+        - generic [ref=e156]:
+          - article [ref=e157]:
+            - generic [ref=e158]:
+              - generic [ref=e159]: M
+              - generic [ref=e160]:
+                - generic [ref=e161]: Mateo
+                - generic [ref=e162]: 14:20 · publicado por vos
+              - generic [ref=e163]: LOGRO
+            - generic [ref=e166]: "Para: familia de Mateo"
+            - paragraph [ref=e167]: ¡Usó el orinal solito por primera vez! Estaba feliz de contárselo a todos. Un gran paso.
+            - generic [ref=e168]:
+              - generic [ref=e169]: "3"
+              - generic [ref=e172]: "1"
+              - generic [ref=e175]: Editar
+          - article [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e178]: M
+              - generic [ref=e179]:
+                - generic [ref=e180]: Mateo
+                - generic [ref=e181]: 09:40 · publicado por vos
+              - generic [ref=e182]: ACTIVIDAD
+            - generic [ref=e185]: "Para: familia de Mateo"
+            - paragraph [ref=e186]: Pintamos con témperas esta mañana. Mateo eligió el azul para todo y se concentró un montón mezclando colores.
+            - generic [ref=e187]: Foto · pintando con témperas
+            - generic [ref=e193]:
+              - generic [ref=e194]: "5"
+              - generic [ref=e197]: "2"
+              - generic [ref=e200]: Editar
+          - article [ref=e201]:
+            - generic [ref=e202]:
+              - generic [ref=e206]:
+                - generic [ref=e207]: Anuncio general
+                - generic [ref=e208]: 07:50 · publicado por vos
+              - generic [ref=e209]: ANUNCIO
+            - generic [ref=e212]: "Para: toda la sala"
+            - paragraph [ref=e213]: El viernes salimos al parque por la mañana. Recuerden mandar gorra y una botellita de agua.
+            - generic [ref=e214]:
+              - generic [ref=e215]: "8"
+              - generic [ref=e218]: "0"
+              - generic [ref=e221]: Editar
+  - button "Open Next.js Dev Tools" [ref=e128] [cursor=pointer]
+  - alert [ref=e132]: Buenas, Caro

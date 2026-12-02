@@ -1,0 +1,76 @@
+- generic [active] [ref=f15e1]:
+  - generic [ref=f15e3]:
+    - complementary [ref=f15e4]:
+      - link "OpenDayCare Sala Soles" [ref=f15e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f15e10]:
+          - generic [ref=f15e11]: OpenDayCare
+          - generic [ref=f15e12]: Sala Soles
+      - generic [ref=f15e13]: Nueva publicación
+      - navigation [ref=f15e16]:
+        - link "Feed" [ref=f15e17] [cursor=pointer]:
+          - /url: /
+        - link "Niños" [ref=f15e20] [cursor=pointer]:
+          - /url: /ninos
+        - link "Avisos" [ref=f15e25] [cursor=pointer]:
+          - /url: /avisos
+        - link "Mi cuenta" [ref=f15e28] [cursor=pointer]:
+          - /url: /mi-cuenta
+      - generic [ref=f15e33]:
+        - generic [ref=f15e34]: C
+        - generic [ref=f15e35]:
+          - generic [ref=f15e36]: Caro Giménez
+          - generic [ref=f15e37]: Maestra · Soles
+        - link "Cerrar sesión" [ref=f15e38] [cursor=pointer]:
+          - /url: /login
+    - main [ref=f15e41]:
+      - generic [ref=f15e42]:
+        - generic [ref=f15e43]:
+          - paragraph [ref=f15e44]: GUARDERÍA · SALA SOLES
+          - heading "Buenas, Caro" [level=1] [ref=f15e45]
+          - paragraph [ref=f15e46]: 12 niños · miércoles 25 nov
+        - generic [ref=f15e47]:
+          - generic [ref=f15e48]: C
+          - generic [ref=f15e49]: Compartí un momento…
+        - generic [ref=f15e54]: PUBLICADO HOY
+        - generic [ref=f15e57]:
+          - article [ref=f15e58]:
+            - generic [ref=f15e59]:
+              - generic [ref=f15e60]: M
+              - generic [ref=f15e61]:
+                - generic [ref=f15e62]: Mateo
+                - generic [ref=f15e63]: 14:20 · publicado por vos
+              - generic [ref=f15e64]: LOGRO
+            - generic [ref=f15e67]: "Para: familia de Mateo"
+            - paragraph [ref=f15e68]: ¡Usó el orinal solito por primera vez! Estaba feliz de contárselo a todos. Un gran paso.
+            - generic [ref=f15e69]:
+              - generic [ref=f15e70]: "3"
+              - generic [ref=f15e73]: "1"
+              - generic [ref=f15e76]: Editar
+          - article [ref=f15e77]:
+            - generic [ref=f15e78]:
+              - generic [ref=f15e79]: M
+              - generic [ref=f15e80]:
+                - generic [ref=f15e81]: Mateo
+                - generic [ref=f15e82]: 09:40 · publicado por vos
+              - generic [ref=f15e83]: ACTIVIDAD
+            - generic [ref=f15e86]: "Para: familia de Mateo"
+            - paragraph [ref=f15e87]: Pintamos con témperas esta mañana. Mateo eligió el azul para todo y se concentró un montón mezclando colores.
+            - generic [ref=f15e88]: Foto · pintando con témperas
+            - generic [ref=f15e94]:
+              - generic [ref=f15e95]: "5"
+              - generic [ref=f15e98]: "2"
+              - generic [ref=f15e101]: Editar
+          - article [ref=f15e102]:
+            - generic [ref=f15e103]:
+              - generic [ref=f15e107]:
+                - generic [ref=f15e108]: Anuncio general
+                - generic [ref=f15e109]: 07:50 · publicado por vos
+              - generic [ref=f15e110]: ANUNCIO
+            - generic [ref=f15e113]: "Para: toda la sala"
+            - paragraph [ref=f15e114]: El viernes salimos al parque por la mañana. Recuerden mandar gorra y una botellita de agua.
+            - generic [ref=f15e115]:
+              - generic [ref=f15e116]: "8"
+              - generic [ref=f15e119]: "0"
+              - generic [ref=f15e122]: Editar
+  - alert [ref=f15e123]

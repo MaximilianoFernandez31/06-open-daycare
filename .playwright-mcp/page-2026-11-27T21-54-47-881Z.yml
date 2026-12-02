@@ -1,0 +1,6 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e223]:
+    - heading "Próximamente" [level=1] [ref=e224]
+    - paragraph [ref=e225]: Estamos trabajando en esta sección.
+  - button "Open Next.js Dev Tools" [ref=e128] [cursor=pointer]
+  - alert [ref=e132]: Próximamente
